@@ -11,7 +11,7 @@ Ta có thể xây dựng một dãy con chỉ toàn số chẵn của dãy Fibon
 
 Với giá trị Fib(0) = 0 . Fib(1)=F(3) =2 . Fib(2) =F(6) =8
 
-Với một giá trị bất kì ta có : Fib(n) = F(3*n) = F(3n-1) + F(3n-2) = 2*F(3n-2) + F(3n-3) =3* F(3n-3) + 2* F(3n-4) = 4* F(3n-3)-F(3n-3) + 2* F(3n-4) = 4* F(3n-3) +F(3n-4) - F(3n-5)= 4* F(3n-3) + F(3n-6) = 4* Fib(n-1) + Fib(n-2)
+Với một giá trị bất kì ta có : Fib(n) = F(3*n) = F(3n-1) + F(3n-2) = 2* F(3n-2) + F(3n-3) =3* F(3n-3) + 2* F(3n-4) = 4* F(3n-3)-F(3n-3) + 2* F(3n-4) = 4* F(3n-3) +F(3n-4) - F(3n-5)= 4* F(3n-3) + F(3n-6) = 4* Fib(n-1) + Fib(n-2)
 
 Vậy dãy con mới sẽ có quy luật :  **Fib(n) = 4*Fib(n-1) + Fib(n-2)**
 
