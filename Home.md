@@ -4,19 +4,19 @@ Welcome to the ProjectEuler wiki!
 1. **ProjectEuler_1** : Result = 234168
 2. **ProjectEuler_2** : Result = 4613732
  
-***
-Với vấn đề 2 của ProjectEuler ta nhận thấy quy luật của các số chẵn trong dãy Fibonacci 1,1,2,3,5,8,13,21,34......
+*** 
+> Với vấn đề 2 của ProjectEuler ta nhận thấy quy luật của các số chẵn trong dãy Fibonacci 1,1,2,3,5,8,13,21,34......
 là F(n) với n là bội số của 3
 
-Ta có thể xây dựng một dãy con chỉ toàn số chẵn của dãy Fibonacci đó là Fib(i) với n =3*i
+>Ta có thể xây dựng một dãy con chỉ toàn số chẵn của dãy Fibonacci đó là Fib(i) với n =3*i
 
-Với giá trị Fib(0) = 0 . Fib(1)=F(3) =2 . Fib(2) =F(6) =8
+>Với giá trị Fib(0) = 0 . Fib(1)=F(3) =2 . Fib(2) =F(6) =8
 
-Với một giá trị bất kì ta có : Fib(n) = F(3*n) = F(3n-1) + F(3n-2) = 2 * F(3n-2) + F(3n-3) =3* F(3n-3) + 2* F(3n-4) = 4* F(3n-3)-F(3n-3) + 2* F(3n-4) = 4* F(3n-3) +F(3n-4) - F(3n-5)= 4* F(3n-3) + F(3n-6) = 4* Fib(n-1) + Fib(n-2)
+>Với một giá trị bất kì ta có : Fib(n) = F(3*n) = F(3n-1) + F(3n-2) = 2 * F(3n-2) + F(3n-3) =3* F(3n-3) + 2* F(3n-4) = 4* F(3n-3)-F(3n-3) + 2* F(3n-4) = 4* F(3n-3) +F(3n-4) - F(3n-5)= 4* F(3n-3) + F(3n-6) = 4* Fib(n-1) + Fib(n-2)
 
-Vậy dãy con mới sẽ có quy luật :  **Fib(n) = 4*Fib(n-1) + Fib(n-2)**
+>Vậy dãy con mới sẽ có quy luật :  **Fib(n) = 4*Fib(n-1) + Fib(n-2)**
 
-Đến đây bài toán đã được giải quyết.
+>Đến đây bài toán đã được giải quyết.
 
 ***
 
