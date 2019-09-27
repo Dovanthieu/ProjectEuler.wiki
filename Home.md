@@ -1,7 +1,8 @@
 Welcome to the ProjectEuler wiki!
 # Solution ProjectEuler
- 
-1. **ProjectEuler_2**
+
+1. **ProjectEuler_1** : Result = 234168
+2. **ProjectEuler_2** : Result = 4613732
  
 ***
 Với vấn đề 2 của ProjectEuler ta nhận thấy quy luật của các số chẵn trong dãy Fibonacci 1,1,2,3,5,8,13,21,34......
@@ -19,4 +20,4 @@ Vậy dãy con mới sẽ có quy luật :  **Fib(n) = 4*Fib(n-1) + Fib(n-2)**
 
 ***
 
-2.
+3.
