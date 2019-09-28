@@ -35,16 +35,16 @@ là F(n) với n là bội số của 3
 ***
 5. **ProjectEuler_5** : Result = 232792560
 
-> S = (n(n+1))/2 là tổng của n số tự nhiên liên tiếp
-
-> S' = (n(n+1)(2n+1))/6 là tổng của bình phương n số tự nhiên liên tiếp
-
-> S^2 - S' = n^4 / 4 + n^3 /6 - n^2/4 - n/6
-
-6. **ProjectEuler_6** : Result = 25164150
-
 > n là số nhỏ nhất chia hết cho mọi số trong tập {l1,l2,...,ln} còn gọi là bội chung nhỏ nhất  (LCM) của tập hợp số
 
 > LCM của hai số tự nhiên x và y được cho bởi LCM (x, y) = x * y / GCD (x, y).
 
 >  Khi LCM được áp dụng cho một tập hợp các số theo tính chất giao hoán và kếp hợp thì : LCM (l1, l2, ..., ln) = LCM (... (LCM (LCM (l1, l2), l3) ...), ln).
+
+6. **ProjectEuler_6** : Result = 25164150
+
+> S = (n(n+1))/2 là tổng của n số tự nhiên liên tiếp
+
+> S' = (n(n+1)(2n+1))/6 là tổng của bình phương n số tự nhiên liên tiếp
+
+> S^2 - S' = n^4 / 4 + n^3 /6 - n^2/4 - n/6
