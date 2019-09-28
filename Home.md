@@ -22,6 +22,7 @@ là F(n) với n là bội số của 3
 4. **ProjectEuler_4** : Result = 906609
 
 > Phương thức Reverse(number) đảo chiều trật tự của number
+
 > Phương thức max(a,b) tìm số Palindromic trong đoạn [a,b]
 
 ***
