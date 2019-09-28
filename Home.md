@@ -19,6 +19,13 @@ là F(n) với n là bội số của 3
 >Đến đây bài toán đã được giải quyết.
 
 ***
+3. **ProjectEuler_3** : Result = 6857
+
+> 
+
+> 
+
+***
 4. **ProjectEuler_4** : Result = 906609
 
 > Phương thức Reverse(number) đảo chiều trật tự của number
