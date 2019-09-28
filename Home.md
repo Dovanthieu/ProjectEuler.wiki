@@ -20,4 +20,8 @@ là F(n) với n là bội số của 3
 
 ***
 
-3.
+6. **ProjectEuler_6** : Result = 25164150
+
+> S = (n(n+1))/2 là tổng của n số tự nhiên liên tiếp
+> S' = (n(n+1)(2n+1))/6 là tổng của bình phương n số tự nhiên liên tiếp
+> S^2 - S' = n^4 / 4 + n^3 /6 - n^2/4 - n/6
