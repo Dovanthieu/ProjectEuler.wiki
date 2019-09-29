@@ -31,7 +31,7 @@ là F(n) với n là bội số của 3
 
 > Và ta thấy p1 * p2 = √n * √n . Vậy nếu p1 > √n  và p2 > √n thì có nghĩa là p1 * p2 > √n * √n = n có nghĩa là thừa số nguyên tố nhỏ nhất phải nằm trong đoạn √n + 1 . Nếu n không phải là số bình phương ta phải lấy phần nguyên của √n hay chính là FloorSqrt(n) .
 
-> SmallPrimeFactor(long n) tìm thừa số nguyên tố nhỏ nhất của n . Dùng vòng lặp for lấy n chia lần cho i trong đoạn [2,FloorSqrt(n)+1] .Nếu  n chia hết cho số nào đó i . i là số nguyên tố nhỏ nhất.Nếu n không chia hết cho số nào đó thì có nghĩa là p1 < √n không tồn tại.Hay p1 >√n và n nếu là tích 2 số nguyên tố p1*p2 giả sử √n < p1< p2  nghĩa là p1*p2 > √n * √n = n là vô lý do đó n chỉ có ước chính nó.Hay n là số nguyên tố 
+> SmallPrimeFactor(long n) tìm thừa số nguyên tố nhỏ nhất của n . Dùng vòng lặp for lấy n chia lần cho i trong đoạn [2,FloorSqrt(n)+1] .Nếu  n chia hết cho số nào đó i . i là số nguyên tố nhỏ nhất.Nếu n không chia hết cho số nào đó thì có nghĩa là p1 < √n không tồn tại.Hay p1 >√n và n nếu là tích 2 số nguyên tố p1* p2 giả sử √n < p1< p2  nghĩa là p1* p2 > √n *  √n = n là vô lý do đó n chỉ có ước chính nó.Hay n là số nguyên tố 
 
 
 ***
